@@ -1,0 +1,10 @@
+[project]
+name = "livekit-telesales"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "livekit-agents[xai]~=1.5",
+    "python-dotenv>=1.2.2",
+]
